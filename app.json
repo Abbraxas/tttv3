@@ -1,0 +1,39 @@
+{
+  "name": "Axiom Tic-Tac-Toe Bot",
+  "description": "Telegram Tic-Tac-Toe with live board image, colour buttons and a bot opponent",
+  "env": {
+    "TELEGRAM_BOT_TOKEN": {
+      "description": "Bot token from @BotFather"
+    },
+    "OWNER_ID": {
+      "description": "Your numeric Telegram ID"
+    },
+    "OWNER_USERNAME": {
+      "description": "Your username without @",
+      "required": false
+    },
+    "SUPPORT_CHANNEL": {
+      "description": "Support channel link or @username",
+      "required": false
+    },
+    "SUPPORT_GROUP": {
+      "description": "Support group link or @username",
+      "required": false
+    },
+    "GAME_IMAGE": {
+      "description": "1 = live image, 0 = text only",
+      "value": "1",
+      "required": false
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    }
+  ],
+  "formation": {
+    "worker": {
+      "quantity": 1
+    }
+  }
+}
